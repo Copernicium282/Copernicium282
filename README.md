@@ -74,14 +74,6 @@ Congratulations you found the first one!
 
 </div>
 
-<h3 align="center">GitHub Stats:</h3>
-
-<div align="center">
-  <a href="https://github-trophies.devomb.com/?username=Copernicium282&theme=dark&no-frame=true&no-bg=true&margin-w=4&title=-Stars,-Followers,-Issues,-PullRequest,-Reviews&column=4">
-    <img src="https://github-trophies.devomb.com/?username=Copernicium282&theme=dark&no-frame=true&no-bg=true&margin-w=4&title=-Stars,-Followers,-Issues,-PullRequest,-Reviews&column=4" alt="Copernicium282 trophies" />
-  </a>
-</div>
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Copernicium282/Copernicium282/gh-pages/snake-dark.svg" />
