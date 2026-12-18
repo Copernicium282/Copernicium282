@@ -10,10 +10,10 @@ Congratulations you found the first one!
 
 <div align="center">
 
-- 🔭 I’m currently working on **learning Rust 🦀**
+- 🔭 I’m currently working on **nothing**
 
-- 🌱 I’m currently researching and learning **Continual learning architectures**
-
+- 🌱 I’m currently researching and learning **Go**
+- 
 - 👯 I’m looking to collaborate on **open source projects**
 
 - 👾 I work on a **Minecraft Modpack (NITRO)** and listen to music in my free time
