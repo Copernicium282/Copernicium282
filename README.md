@@ -1,77 +1,98 @@
-<h1 align="center">Hi 👋, I'm Amit Prasad</h1>
-<h3 align="center">A passionate Ethereum developer</h3>
+<div align="center">
+
+# Hi, I'm Amit Prasad
+
+**Backend and cloud-native developer** working with TypeScript and Rust, learning Go.
+
+I build backend services, CLIs, and developer tooling, with a focus on
+security-minded design. Currently going deeper into Go and Kubernetes,
+and contributing to open source.
+
+[Email](mailto:ampr2006rmp@gmail.com) &nbsp;|&nbsp; [Discord](https://discord.com/users/ir192m2)
+
+</div>
 
 <!--
 Hi! This is an easter egg.
 Congratulations you found the first one!
 -->
 
+---
 
+## What I work on
 
-<div align="center">
+- **Backend engineering:** APIs, services, CLIs, and data pipelines in TypeScript/Node.js and Rust. Learning Go.
+- **Infrastructure and DevOps:** Linux, Docker, Bash, Git, CI/CD, packaging and reproducible builds. Learning Kubernetes and Helm.
+- **Security fundamentals:** applied cryptography, encryption, hashing, key handling, and tamper-evident data.
+- **Frontend when the product needs it:** React, Vite, and Tailwind CSS for tools and dashboards.
 
-- 🔭 I’m currently working on **nothing**
+## Highlights
 
-- 🌱 I’m currently researching and learning **Go**
-- 
-- 👯 I’m looking to collaborate on **open source projects**
+- **Caesar:** self-sovereign password manager with an encrypted local vault, TypeScript CLI and HTTP API, and Docker packaging. Built around client-side key handling and a clear threat model.
+- **Ski** (Rust): merged MTP device mounting support for a Linux file manager built with egui and Wayland.
+- **Instifi** (TypeScript, UI/UX): rebuilt the console UI as one design system and improved end-to-end test coverage.
+- **Agent008** (TypeScript): implementation, evaluation evidence, and security review for an AI agent project.
 
-- 👾 I work on a **Minecraft Modpack (NITRO)** and listen to music in my free time
+## More projects
 
-- ⚡ Fun fact: **I use arch-based distro btw (CachyOS Hyprland user)**
+- **ThreatAhead (CtrlXploit):** ML prototype that forecasts network attack stages from traffic data. Built for Smart India Hackathon 2026 around a world model of network behaviour, offline CPU inference, and explainable alerts.
+- **Medicine Chain Supply Tracker:** tamper-evident audit trail for medicine batches using SHA-256 hash chaining, with Firebase, Supabase, and IndexedDB backup.
+- **Shidonia-no-Kishi:** Shell and QML customization and packaging for Hyprland, SDDM, and GRUB.
+- **Earlier Web3 work:** eth.buildv2, Othello, and solidity.build, TypeScript/React products with contract-state and graph tooling. The cryptography, state-machine, and data-integrity ideas from that period carry over to my current work.
 
-</div>
+## Tech stack
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="mailto:ampr2006rmp@gmail.com"><img align="center" src="https://images.icon-icons.com/2631/PNG/512/gmail_new_logo_icon_159149.png" alt="email" height="43" width="40" /></a>
-<a href="https://discord.com/users/ir192m2" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="ir192m2" height="30" width="40" /></a>
-</p>
+**Languages**
 
-<h3 align="center">Tech Stack:</h3>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-<div align="center">
+**Backend and data**
 
-<table align="center">
-  <!-- Web3 / Blockchain -->
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+**Infrastructure and tooling**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Currently learning**
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+
+**EVM and smart contracts (earlier work)**
+
+<table>
   <tr>
-    <td align="center"><a href="https://soliditylang.org"><img width="50" height="50" src="icons/solidity.svg"/></a><br/>Solidity</td>
-    <td align="center"><a href="https://ethereum.org"><img width="50" height="50" src="icons/ethereum.svg"/></a><br/>Ethereum</td>
-    <td align="center"><a href="https://book.getfoundry.sh"><img width="50" height="50" src="icons/foundry.png"/></a><br/>Foundry</td>
-    <td align="center"><a href="https://chain.link"><img width="50" height="50" src="icons/Chainlink-Symbol-Blue.svg"/></a><br/>Chainlink</td>
-    <td align="center"><a href="https://remix.ethereum.org"><img width="50" height="50" src="icons/remix.png"/></a><br/>Remix</td>
-    <td align="center"><a href="https://ipfs.io"><img width="50" height="50" src="icons/ipfs.png"/></a><br/>IPFS</td>
-  </tr>
-  <!-- Frontend / Build -->
-  <tr>
-    <td align="center"><a href="https://react.dev"><img width="50" height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"/></a><br/>React</td>
-    <td align="center"><a href="https://www.typescriptlang.org"><img width="50" height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"/></a><br/>TypeScript</td>
-    <td align="center"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img width="50" height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"/></a><br/>JavaScript</td>
-    <td align="center"><a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img width="50" height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"/></a><br/>HTML5</td>
-    <td align="center"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img width="50" height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"/></a><br/>CSS3</td>
-    <td align="center"><a href="https://tailwindcss.com"><img width="50" height="50" src="icons/tailwind.svg"/></a><br/>Tailwind</td>
-  </tr>
-  <!-- Backend / Infra -->
-  <tr>
-    <td align="center"><a href="https://nodejs.org"><img width="50" height="50" src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg"/></a><br/>Node.js</td>
-    <td align="center"><a href="https://expressjs.com"><img width="50" height="50" src="icons/express.svg"/></a><br/>Express</td>
-    <td align="center"><a href="https://www.docker.com"><img width="50" height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg"/></a><br/>Docker</td>
-    <td align="center"><a href="https://www.mongodb.com"><img width="50" height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg"/></a><br/>MongoDB</td>
-    <td align="center"><a href="https://firebase.google.com"><img width="50" height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg"/></a><br/>Firebase</td>
-    <td align="center"><a href="https://www.supabase.com"><img width="50" height="50" src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg"/></a><br/>Supabase</td>
-  </tr>
-  <!-- Tools / Editors -->
-  <tr>
-    <td align="center"><a href="https://www.w3schools.com/cpp/"><img width="50" height="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg"/></a><br/>C++</td>
-    <td align="center"><a href="https://www.gnu.org/software/bash/"><img width="50" height="50" src="icons/bash.svg"/></a><br/>Bash</td>
-    <td align="center"><a href="https://git-scm.com"><img width="50" height="50" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"/></a><br/>Git</td>
-    <td align="center"><a href="https://code.visualstudio.com"><img width="50" height="50" src="icons/vscode.svg"/></a><br/>VS Code</td>
-    <td align="center"><a href="https://kate-editor.org"><img width="50" height="50" src="icons/kate.svg"/></a><br/>Kate</td>
-    <td align="center"><a href="https://zed.dev"><img width="50" height="50" src="icons/zed.svg"/></a><br/>Zed</td>
+    <td align="center"><a href="https://soliditylang.org"><img width="44" height="44" src="icons/solidity.svg"/></a><br/>Solidity</td>
+    <td align="center"><a href="https://ethereum.org"><img width="44" height="44" src="icons/ethereum.svg"/></a><br/>Ethereum</td>
+    <td align="center"><a href="https://book.getfoundry.sh"><img width="44" height="44" src="icons/foundry.png"/></a><br/>Foundry</td>
   </tr>
 </table>
 
-</div>
+## Off the clock
+
+- Maintaining a Minecraft modpack ([NITRO](https://github.com/Copernicium282/NITRO)).
+- Daily-driving CachyOS with Hyprland.
+- Listening to music and occasionally fixing the player I listen with.
 
 <div align="center">
   <picture>
