@@ -24,6 +24,7 @@ Congratulations you found the first one!
 - **Backend engineering:** APIs, services, CLIs, and data pipelines in TypeScript/Node.js and Rust. Learning Go.
 - **Infrastructure and DevOps:** Linux, Docker, Bash, Git, CI/CD, packaging and reproducible builds. Learning Kubernetes and Helm.
 - **Security fundamentals:** applied cryptography, encryption, hashing, key handling, and tamper-evident data.
+- **Agentic AI development:** building with the Claude API, MCP, and coding agents, and reviewing and evaluating agent-generated code.
 - **Frontend when the product needs it:** React, Vite, and Tailwind CSS for tools and dashboards.
 
 ## Highlights
@@ -36,6 +37,7 @@ Congratulations you found the first one!
 ## More projects
 
 - **Medicine Chain Supply Tracker:** tamper-evident audit trail for medicine batches using SHA-256 hash chaining, with Firebase, Supabase, and IndexedDB backup.
+- **Building with the Claude API:** notes and notebooks working with the Claude API, tool use, and agent workflows.
 - **Shidonia-no-Kishi:** Shell and QML customization and packaging for Hyprland, SDDM, and GRUB.
 - **Earlier Web3 work:** eth.buildv2, Othello, and solidity.build, TypeScript/React products with contract-state and graph tooling. The cryptography, state-machine, and data-integrity ideas from that period carry over to my current work.
 
@@ -74,6 +76,14 @@ Congratulations you found the first one!
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**AI and agentic development**
+
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![LLM Agents](https://img.shields.io/badge/LLM_Agents-111827?style=flat-square)
+![Coding Agents](https://img.shields.io/badge/Coding_Agents-374151?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
+![Agentic Workflows](https://img.shields.io/badge/Agentic_Workflows-4B5563?style=flat-square)
 
 **Currently learning**
 
