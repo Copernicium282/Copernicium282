@@ -35,10 +35,13 @@ Congratulations you found the first one!
 
 ## More projects
 
-- **ThreatAhead (CtrlXploit):** ML prototype that forecasts network attack stages from traffic data. Built for Smart India Hackathon 2026 around a world model of network behaviour, offline CPU inference, and explainable alerts.
 - **Medicine Chain Supply Tracker:** tamper-evident audit trail for medicine batches using SHA-256 hash chaining, with Firebase, Supabase, and IndexedDB backup.
 - **Shidonia-no-Kishi:** Shell and QML customization and packaging for Hyprland, SDDM, and GRUB.
 - **Earlier Web3 work:** eth.buildv2, Othello, and solidity.build, TypeScript/React products with contract-state and graph tooling. The cryptography, state-machine, and data-integrity ideas from that period carry over to my current work.
+
+## Code review and collaboration
+
+- **ThreatAhead (CtrlXploit, Smart India Hackathon 2026):** reviewer and code auditor for a teammate-led ML prototype that forecasts network attack stages from traffic data. Studied the theory behind world models and sequence models such as LSTMs and GRUs, without going deep into the underlying math and algorithms.
 
 ## Tech stack
 
