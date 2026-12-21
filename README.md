@@ -2,11 +2,11 @@
 
 # Hi, I'm Amit Prasad
 
-**Backend and cloud-native developer** working with TypeScript and Rust, learning Go.
+**Full-stack developer** working with TypeScript, React, and Rust, learning Go.
 
-I build backend services, CLIs, and developer tooling, with a focus on
-security-minded design. Currently going deeper into Go and Kubernetes,
-and contributing to open source.
+I build frontend interfaces and backend services with a focus on
+security-minded design. Currently learning Go and Kubernetes, and
+contributing to open source.
 
 [Email](mailto:ampr2006rmp@gmail.com) &nbsp;|&nbsp; [Discord](https://discord.com/users/ir192m2)
 
@@ -21,25 +21,32 @@ Congratulations you found the first one!
 
 ## What I work on
 
+- **Frontend engineering:** React 19, Vite, TypeScript, Tailwind CSS, React Flow, and design-system work for tools, dashboards, and browser extensions.
 - **Backend engineering:** APIs, services, CLIs, and data pipelines in TypeScript/Node.js and Rust. Learning Go.
-- **Infrastructure and DevOps:** Linux, Docker, Bash, Git, CI/CD, packaging and reproducible builds. Learning Kubernetes and Helm.
+- **Tools and infrastructure:** Linux, Docker, Bash, Git, GitHub Actions, packaging. Learning Kubernetes and Helm.
 - **Security fundamentals:** applied cryptography, encryption, hashing, key handling, and tamper-evident data.
 - **Agentic AI development:** building with the Claude API, MCP, and coding agents, and reviewing and evaluating agent-generated code.
-- **Frontend when the product needs it:** React, Vite, and Tailwind CSS for tools and dashboards.
 
 ## Highlights
 
-- **Caesar:** self-sovereign password manager with an encrypted local vault, TypeScript CLI and HTTP API, and Docker packaging. Built around client-side key handling and a clear threat model.
+- **Caesar:** self-sovereign password manager with an encrypted local vault, TypeScript CLI and HTTP API, Docker packaging, and a React 19 + Vite browser extension. Built around client-side key handling and a clear threat model.
 - **Ski** (Rust): merged MTP device mounting support for a Linux file manager built with egui and Wayland.
-- **Instifi** (TypeScript, UI/UX): rebuilt the console UI as one design system and improved end-to-end test coverage.
+- **Instifi** (TypeScript, React): rebuilt the console UI as one light/dark design system, removed three conflicting style layers, and improved end-to-end test coverage.
 - **Agent008** (TypeScript): implementation, evaluation evidence, and security review for an AI agent project.
+
+## Frontend work
+
+- **eth.buildv2:** visual, block-based Ethereum programming environment with a React Flow graph canvas, typed node packs, zustand + zundo undo/redo, Tailwind CSS 4, and worker-based compilation. React 19 + Vite 8 + TypeScript 6.
+- **solidity.build:** drag-and-drop Solidity contract builder with live code generation, browser compilation via solc-js, and a React 18 UI.
+- **Othello:** React 19 + TypeScript game client with MetaMask session keys, 1.2s polling, pixel-art board, alpha-beta AI opponent, leaderboard, and treasury settlement UI.
+- **Caesar extension:** React 19 + Vite Firefox/Zen extension with autofill, TOTP, password generation, zxcvbn strength detection, and letter-avatar favicons, packaged as a signed .xpi via web-ext.
 
 ## More projects
 
 - **Medicine Chain Supply Tracker:** tamper-evident audit trail for medicine batches using SHA-256 hash chaining, with Firebase, Supabase, and IndexedDB backup.
 - **Building with the Claude API:** notes and notebooks working with the Claude API, tool use, and agent workflows.
 - **Shidonia-no-Kishi:** Shell and QML customization and packaging for Hyprland, SDDM, and GRUB.
-- **Earlier Web3 work:** eth.buildv2, Othello, and solidity.build, TypeScript/React products with contract-state and graph tooling. The cryptography, state-machine, and data-integrity ideas from that period carry over to my current work.
+- **Earlier Web3 contracts:** the Solidity/EVM side of eth.buildv2, Othello, and solidity.build. The cryptography, state-machine, and data-integrity ideas from that period carry over to my current work.
 
 ## Code review and collaboration
 
@@ -64,18 +71,20 @@ Congratulations you found the first one!
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
+**Frontend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![React Flow](https://img.shields.io/badge/React_Flow-FF0072?style=flat-square)
+![Zustand](https://img.shields.io/badge/Zustand-2D2D2D?style=flat-square)
+
 **Infrastructure and tooling**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **AI and agentic development**
 
