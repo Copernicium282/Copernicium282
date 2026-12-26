@@ -29,7 +29,7 @@ Congratulations you found the first one!
 
 ## Highlights
 
-- **Caesar:** self-sovereign password manager with an encrypted local vault, TypeScript CLI and HTTP API, Docker packaging, and a React 19 + Vite browser extension. Built around client-side key handling and a clear threat model.
+- **Caesar:** self-sovereign password manager with an encrypted local vault, TypeScript CLI and HTTPS API, Docker packaging, and a React 19 + Vite browser extension. Built around client-side key handling and a clear threat model.
 - **Ski** (Rust): merged MTP device mounting support for a Linux file manager built with egui and Wayland.
 - **Instifi** (TypeScript, React): rebuilt the console UI as one light/dark design system, removed three conflicting style layers, and improved end-to-end test coverage.
 - **Agent008** (TypeScript): implementation, evaluation evidence, and security review for an AI agent project.
